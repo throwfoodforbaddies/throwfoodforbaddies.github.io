@@ -1,0 +1,50 @@
+[
+  {
+    "enabled": true,
+    "slug": "guides",
+    "pageType": "hub",
+    "navLabel": "Guides",
+    "title": "Throw Food For Baddies Guides",
+    "description": "Every Throw Food For Baddies guide on this site in one place: Throw Food For Baddies Beginner Guide, Throw Food For Baddies Better, Throw Food For Baddies…",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Index",
+      "heading": "Throw Food For Baddies Guides",
+      "lead": "All 4 Throw Food For Baddies guides pages, grouped in one list. Each link opens a dedicated page."
+    },
+    "sections": [
+      {
+        "id": "all-pages",
+        "heading": "All Throw Food For Baddies Guides",
+        "intro": "Pick a topic below. New Throw Food For Baddies pages in this section are added here as soon as they are published.",
+        "links": [
+          {
+            "label": "Throw Food For Baddies Beginner Guide",
+            "slug": "beginner-guide",
+            "description": "Learn the Throw Food For Baddies gameplay loop, first steps, controls, upgrades, food and resource planning. Updated with verified tables and progression tips."
+          },
+          {
+            "label": "Throw Food For Baddies Better",
+            "slug": "better",
+            "description": "Learn how better food upgrades relate to strength, income, and area progression in Throw Food For Baddies, when to buy them. Updated with full tables and tips."
+          },
+          {
+            "label": "Throw Food For Baddies Community",
+            "slug": "community",
+            "description": "Find checked Throw Food For Baddies community resources, including Discord, Roblox group, Reddit, and creator links. Updated with full tables and tips."
+          },
+          {
+            "label": "Throw Food For Baddies Lucky Throws",
+            "slug": "lucky",
+            "description": "Understand lucky throws in Throw Food For Baddies, how luck and throwing distance relate, how to plan for rare Baddies. Updated with full tables and tips."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "screenshots": [],
+    "relatedSlugs": [],
+    "lastReviewed": "2026-11-27"
+  }
+]
